@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T02:55:22.337Z",
+ "updatedAt": "2026-11-30T13:23:31.089Z",
  "sources": [
   {
    "name": "OpenAI",
@@ -23,7 +23,7 @@
    "name": "Hugging Face",
    "section": "ai",
    "ok": true,
-   "count": 919
+   "count": 920
   },
   {
    "name": "MIT Tech Review",
@@ -59,7 +59,7 @@
    "name": "Engadget",
    "section": "tech",
    "ok": true,
-   "count": 0
+   "count": 20
   },
   {
    "name": "9to5Mac",
@@ -82,6 +82,213 @@
  ],
  "items": [
   {
+   "id": "4b9d23f0a60546c9",
+   "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
+   "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/",
+   "source": "9to5Mac",
+   "section": "tech",
+   "publishedAt": "2026-11-30T13:19:06.000Z",
+   "summary": "As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS. The star of the show is an extremely vivid red HomePod mini 2, with a color-matched woven power cord to go with the mesh fabric … more…"
+  },
+  {
+   "id": "674c47ae620a00a0",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "url": "https://weights-as-code.pages.dev/",
+   "source": "Hacker News",
+   "section": "ai",
+   "publishedAt": "2026-11-30T13:00:19.000Z",
+   "summary": "13 points · 0 comments"
+  },
+  {
+   "id": "c3fe06df05bb1be0",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Tech Review",
+   "section": "ai",
+   "publishedAt": "2026-11-30T13:00:00.000Z",
+   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but…"
+  },
+  {
+   "id": "a7e9fadfd5235a79",
+   "title": "Apple unveils all-new (RED) collection of products",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+   "source": "Apple Newsroom",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:59:11.580Z",
+   "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection."
+  },
+  {
+   "id": "d48c7183e94a2ef0",
+   "title": "AI is Now Smarter than Me",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "source": "Hacker News",
+   "section": "ai",
+   "publishedAt": "2026-11-30T12:56:40.000Z",
+   "summary": "10 points · 3 comments"
+  },
+  {
+   "id": "c395be3da662274f",
+   "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
+   "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+   "source": "9to5Mac",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:54:34.000Z",
+   "summary": "The UK government is considering calls to ban the use of smart glasses with cameras like Meta Ray-Ban after growing concern about abuse of the ability to film people without their knowledge. A growing number of organizations around the world have already banned the use of the devices, but it’s…"
+  },
+  {
+   "id": "b9b21100930e9569",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:24:47.000Z",
+   "summary": "69 points · 34 comments"
+  },
+  {
+   "id": "5afb8401d159c62b",
+   "title": "Roc version 0.1.0, eight years in the making",
+   "url": "https://rtfeldman.com/roc-0.1.0",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:15:41.000Z",
+   "summary": "47 points · 4 comments"
+  },
+  {
+   "id": "beb1f4eb3cd299d5",
+   "title": "The very fun Nex Playground is 30 percent off during Cyber Monday",
+   "url": "https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026",
+   "source": "The Verge",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:15:00.000Z",
+   "summary": "The Nex Playground’s tracking camera is built right into the front of the console. | Photo: Sean Hollister / The Verge The Nex Playground motion-controlled game console made for kids is on sale for $209 during Cyber Monday at Amazon, Best Buy, and Target, a $90 discount from its usual price, and…"
+  },
+  {
+   "id": "3bb79beb72278d9c",
+   "title": "Should revamped iPhone notifications allow us to block promos? [Poll]",
+   "url": "https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll/",
+   "source": "9to5Mac",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:11:07.000Z",
+   "summary": "Way back in 2020, I wrote a feature request asking for more finely grained control over notifications. While Apple does fulfill many of these, this one hasn’t yet happened. A new report says that the company is planning to revamp notifications as part of iOS 28, but it isn’t clear if it will go as…"
+  },
+  {
+   "id": "7bc581e745e09315",
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "source": "Hacker News",
+   "section": "ai",
+   "publishedAt": "2026-11-30T12:09:28.000Z",
+   "summary": "164 points · 54 comments"
+  },
+  {
+   "id": "85b6631b08dba4ef",
+   "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+   "url": "https://github.com/0xSufi/fieldforge",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:05:44.000Z",
+   "summary": "7 points · 1 comments"
+  },
+  {
+   "id": "f28e837432e4b394",
+   "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+   "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+   "source": "Ars Technica",
+   "section": "tech",
+   "publishedAt": "2026-11-30T12:00:18.000Z",
+   "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think."
+  },
+  {
+   "id": "69908c2a2bd35c7d",
+   "title": "The best Cyber Monday deals we’ve found so far",
+   "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+   "source": "The Verge",
+   "section": "tech",
+   "publishedAt": "2026-11-30T11:27:20.000Z",
+   "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still do. This…"
+  },
+  {
+   "id": "119438c9751b51b4",
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "Hugging Face",
+   "section": "ai",
+   "publishedAt": "2026-11-30T11:16:32.000Z",
+   "summary": ""
+  },
+  {
+   "id": "c72ca7afc997fc13",
+   "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+   "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
+   "source": "The Verge",
+   "section": "tech",
+   "publishedAt": "2026-11-30T11:15:00.000Z",
+   "summary": "Not all great gifts cost a ton of money. If you know someone constantly plagued by dead (or misplaced) wireless earbuds, snag them a pair of wired USB-C Apple EarPods while they’re down to just $9.99 (originally $19.99) at Best Buy. Already one of the best values in audio thanks to their pretty…"
+  },
+  {
+   "id": "2d48f490bc0894b6",
+   "title": "Apple Could Be Forced to Allow Rival App Stores in Yet Another Country",
+   "url": "https://www.macrumors.com/2026/11/30/apple-could-allow-rival-app-stores-in-chile/",
+   "source": "MacRumors",
+   "section": "tech",
+   "publishedAt": "2026-11-30T11:10:25.000Z",
+   "summary": "Apple is facing demands to allow third-party app stores in yet another country, with Chile's competition regulator seeking changes to its rules and a fine of more than $80 million. announced late last week that it had brought a case against Apple before the country's competition tribunal. It…"
+  },
+  {
+   "id": "d446cf01bb87587c",
+   "title": "US county court is now paper-only following cybersecurity incident",
+   "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+   "source": "The Verge",
+   "section": "tech",
+   "publishedAt": "2026-11-30T10:35:46.000Z",
+   "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the…"
+  },
+  {
+   "id": "3d6a97717877ae89",
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Tech Review",
+   "section": "ai",
+   "publishedAt": "2026-11-30T10:00:00.000Z",
+   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US…"
+  },
+  {
+   "id": "0402764a2f7f9304",
+   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+   "url": "https://news.ycombinator.com/item?id=50697631",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-30T09:28:41.000Z",
+   "summary": "425 points · 150 comments"
+  },
+  {
+   "id": "22d3f2d90187e3b1",
+   "title": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
+   "url": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
+   "source": "9to5Mac",
+   "section": "tech",
+   "publishedAt": "2026-11-30T08:01:46.000Z",
+   "summary": "The official 2026 Amazon Cyber Monday main event is now live! This is it, the final 24-hours of the biggest deal season of the year has arrived and the clock starts ticking now. With AirPods Pro 3 now live again at a wild $100 off, crazy $400 price drops on M5 MacBook Air, the now even lower deal…"
+  },
+  {
+   "id": "c44f3eed38a938c4",
+   "title": "Emulator for Symbolics XL-1200 Lisp machine",
+   "url": "https://unya.github.io/xl1200-emu/",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-30T04:17:15.000Z",
+   "summary": "62 points · 7 comments"
+  },
+  {
+   "id": "1bf4e18688301ed9",
+   "title": "Sudoku's Hidden Rule",
+   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-30T03:49:48.000Z",
+   "summary": "328 points · 152 comments"
+  },
+  {
    "id": "74af759548d217e0",
    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
    "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
@@ -89,6 +296,15 @@
    "section": "tech",
    "publishedAt": "2026-11-30T01:40:11.000Z",
    "summary": "9 points · 1 comments"
+  },
+  {
+   "id": "fe7877b8440d66ef",
+   "title": "How to find your Roku remote using its built-in finder",
+   "url": "https://www.engadget.com/2328800/how-to-find-roku-remote/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-30T01:30:00.000Z",
+   "summary": "Losing your remote is a lot less aggravating when it can easily be located. Rokus with newer remotes can emit sounds to help you find them."
   },
   {
    "id": "44faff4864169e0d",
@@ -100,6 +316,15 @@
    "summary": "8 points · 0 comments"
   },
   {
+   "id": "99e7eb02eec37c6a",
+   "title": "What the little speedometer icon means on your Samsung Galaxy",
+   "url": "https://www.engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-30T01:00:00.000Z",
+   "summary": "The small speedometer icon on your Galaxy means Enhanced Processing is on. Here's what it means."
+  },
+  {
    "id": "8cf14146b44207cf",
    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
@@ -109,6 +334,33 @@
    "summary": "47 points · 16 comments"
   },
   {
+   "id": "dd5ba6f4aa10cfeb",
+   "title": "6 common issues with smart home hubs",
+   "url": "https://www.engadget.com/2327188/common-issues-smart-home-hub/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-30T00:45:00.000Z",
+   "summary": "Smart hubs can be helpful if your internet connection is sketchy, but they're not without their flaws. Here are some common issues."
+  },
+  {
+   "id": "1c8b56e9801197f1",
+   "title": "How to use Safari's Distraction Control feature to get rid of annoying pop-ups and ads",
+   "url": "https://www.engadget.com/2327158/how-to-use-safari-hide-distractions-feature/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-30T00:30:00.000Z",
+   "summary": "Safari's Distraction Control can clean up cluttered web pages on iPhone, iPad and Mac, but it has some big limits. Here's what to know before you try it."
+  },
+  {
+   "id": "5cbffc88a0066aae",
+   "title": "10 cool 3D printer projects that could upgrade your home",
+   "url": "https://www.engadget.com/2324757/cool-3d-printer-project-could-upgrade-home/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-30T00:15:00.000Z",
+   "summary": "The right 3D printing project can save the money you'd spend on a dedicated device, upgrade your desk setup and much more."
+  },
+  {
    "id": "5d45dafb297123b5",
    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
@@ -116,6 +368,33 @@
    "section": "tech",
    "publishedAt": "2026-11-30T00:00:00.000Z",
    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+  },
+  {
+   "id": "651325282be1ec3d",
+   "title": "How to clean your Xbox Series X without damaging it",
+   "url": "https://www.engadget.com/2327044/how-to-clean-xbox-series-x/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-30T00:00:00.000Z",
+   "summary": "Dust can hurt your Xbox Series X, but so can cleaning it the wrong way. Here's how to keep your console in top shape without taking any big risks."
+  },
+  {
+   "id": "d26a3da7061b8a77",
+   "title": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
+   "url": "https://www.engadget.com/2326970/what-apple-threat-notifications-look-like/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T23:45:00.000Z",
+   "summary": "Legitimate Apple warnings don't ask you to run tests or open links."
+  },
+  {
+   "id": "27dbdec94c550f88",
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-29T23:42:42.000Z",
+   "summary": "305 points · 270 comments"
   },
   {
    "id": "c2dfdc1031d7d14a",
@@ -172,6 +451,15 @@
    "summary": "102 points · 38 comments"
   },
   {
+   "id": "7bf50b75e0aef110",
+   "title": "The pros and cons of using Bose headphones",
+   "url": "https://www.engadget.com/2326954/using-bose-headphones-pros-cons/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T23:30:00.000Z",
+   "summary": "Bose is an excellent option in this wireless era of listening and the brand has some of the best active noise canceling headphones in the business."
+  },
+  {
    "id": "e4f35d23b0ef7741",
    "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
    "url": "https://github.com/oxydizer/rediwm",
@@ -188,6 +476,42 @@
    "section": "tech",
    "publishedAt": "2026-11-29T23:02:27.000Z",
    "summary": "299 points · 135 comments"
+  },
+  {
+   "id": "05adefe927e7a419",
+   "title": "Here's what you need to know before buying an Amazon Fire TV Stick",
+   "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T23:00:00.000Z",
+   "summary": "Amazon doesn't make it easy to know which Fire TV Stick is best for you."
+  },
+  {
+   "id": "03a53b902ce21582",
+   "title": "Why does the iPhone Duo have two battery health values in Settings?",
+   "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T22:30:00.000Z",
+   "summary": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention."
+  },
+  {
+   "id": "84814fc3ff1894fe",
+   "title": "Can you play GTA 6 on your Xbox One?",
+   "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T22:15:00.000Z",
+   "summary": "Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy."
+  },
+  {
+   "id": "fadcf061a8c2903b",
+   "title": "This important Apple Mail security setting makes you harder to track",
+   "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T22:00:00.000Z",
+   "summary": "It hides your IP address and privately accesses remote content."
   },
   {
    "id": "ac4929e9d435fc2c",
@@ -208,6 +532,15 @@
    "summary": "47 points · 26 comments"
   },
   {
+   "id": "e08d34472a5437af",
+   "title": "Why the iOS 27 MiniPlayer is a game changer for CarPlay users",
+   "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T21:45:00.000Z",
+   "summary": "CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it."
+  },
+  {
    "id": "de42a40c77accee7",
    "title": "Jensen Huang scheduled to testify before Congress this week",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
@@ -215,6 +548,15 @@
    "section": "tech",
    "publishedAt": "2026-11-29T21:43:48.000Z",
    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees…"
+  },
+  {
+   "id": "2791446c6da00837",
+   "title": "Why you probably shouldn't put security cameras behind a window",
+   "url": "https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window/",
+   "source": "Engadget",
+   "section": "tech",
+   "publishedAt": "2026-11-29T21:30:00.000Z",
+   "summary": "Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues."
   },
   {
    "id": "6597f548669c6201",
@@ -1144,6 +1486,15 @@
    "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type."
   },
   {
+   "id": "4f427ba4e6a58ffe",
+   "title": "Zen of Palm (2003) [pdf]",
+   "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-28T20:57:03.000Z",
+   "summary": "7 points · 0 comments"
+  },
+  {
    "id": "f5319246d6fecbfd",
    "title": "Werner Vogels' Tech predictions for 2027 and beyond",
    "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
@@ -1828,6 +2179,24 @@
    "summary": "121 points · 50 comments"
   },
   {
+   "id": "0f2dfe7208d98ff8",
+   "title": "The state of Rust allocators in 2026: stabilised",
+   "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-28T09:42:09.000Z",
+   "summary": "139 points · 54 comments"
+  },
+  {
+   "id": "1b30e9d8522e026d",
+   "title": "So, how fast is numerical computation in Lean?",
+   "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-28T07:28:36.000Z",
+   "summary": "40 points · 2 comments"
+  },
+  {
    "id": "206d7feac9492e23",
    "title": "HomePod Mini 2 in (RED) Seemingly Spotted Ahead of Announcement",
    "url": "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/",
@@ -1882,6 +2251,15 @@
    "summary": "176 points · 170 comments"
   },
   {
+   "id": "e854d164fd5c82be",
+   "title": "Universal 3D nanoscale assembly with DNA polycubes",
+   "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-28T02:02:38.000Z",
+   "summary": "22 points · 3 comments"
+  },
+  {
    "id": "ee836fd566d58187",
    "title": "We found 60-odd Black Friday deals we love for $100 or less",
    "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
@@ -1889,6 +2267,24 @@
    "section": "tech",
    "publishedAt": "2026-11-28T01:30:00.000Z",
    "summary": "The translucent Beats Studio Buds Plus are down to $89.95, matching their lowest price to date. | Photo: Chris Welch / The Verge Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too…"
+  },
+  {
+   "id": "b51397b6556bf0f9",
+   "title": "Historic Great Lakes Bulker Departs for Boneyard",
+   "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-28T01:08:30.000Z",
+   "summary": "32 points · 11 comments"
+  },
+  {
+   "id": "3802ab1454882288",
+   "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+   "url": "https://hyperties.org/machine/games/zork/",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-28T00:25:06.000Z",
+   "summary": "64 points · 7 comments"
   },
   {
    "id": "86536afa69f698ba",
@@ -2231,6 +2627,15 @@
    "section": "tech",
    "publishedAt": "2026-11-27T19:22:45.000Z",
    "summary": "Apple TV (only $6.99/month for Black Friday) is about to debut its next major sci-fi series: Neuromancer. A recent behind-the-scenes piece reveals new details on what could be the streamer’s next Severance or Pluribus-sized hit. more…"
+  },
+  {
+   "id": "378e1f964f3df44b",
+   "title": "Cloth Simulation with XBPD",
+   "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+   "source": "Hacker News",
+   "section": "tech",
+   "publishedAt": "2026-11-27T19:21:54.000Z",
+   "summary": "23 points · 6 comments"
   },
   {
    "id": "1e844223bc6840e4",
@@ -43343,267 +43748,6 @@
    "section": "tech",
    "publishedAt": "2026-10-31T13:30:00.000Z",
    "summary": "The iPhone Pro has changed plenty since it was released in 2019, but how do the 2026 iPhone Pro prices fare in comparison with its original price?"
-  },
-  {
-   "id": "d6c0e5fb747ed533",
-   "title": "Why you should never point a laser pointer at any aircraft",
-   "url": "https://www.engadget.com/2301206/why-you-should-never-point-a-laser-pointer-at-any-aircraft/",
-   "source": "Engadget",
-   "section": "tech",
-   "publishedAt": "2026-10-31T13:15:00.000Z",
-   "summary": "Unfortunately, some people need to hear this."
-  },
-  {
-   "id": "fc01da7a0f4c154a",
-   "title": "Top Stories: Apple's Big MacBook Pro, iPad mini and iMac Updates",
-   "url": "https://www.macrumors.com/2026/10/31/top-stories-apple-macbook-pro-ipad-mini-imac-updates/",
-   "source": "MacRumors",
-   "section": "tech",
-   "publishedAt": "2026-10-31T13:00:12.000Z",
-   "summary": "One busy week after another for Apple has left our heads spinning, with this week seeing several Mac updates as well as a revamped iPad mini. All of this week's craziness comes right on the heels of last Friday's iPhone Duo launch, not to mention all of the other products now available or still in…"
-  },
-  {
-   "id": "a7f5aae3f28661d3",
-   "title": "Why your games take up way more drive space than expected (even when uninstalled)",
-   "url": "https://www.engadget.com/2299478/games-take-up-more-drive-space-expected/",
-   "source": "Engadget",
-   "section": "tech",
-   "publishedAt": "2026-10-31T13:00:00.000Z",
-   "summary": "Even after uninstalling a game, there are often remnants of data left in your storage. Some you may want to leave, and some you should delete manually."
-  },
-  {
-   "id": "46450b8e0cb19bd2",
-   "title": "Show HN: A language model that lives in a boot sector",
-   "url": "https://github.com/kerlenton/bootgpt",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T12:58:29.000Z",
-   "summary": "11 points · 0 comments"
-  },
-  {
-   "id": "6ddfde7316931249",
-   "title": "How to improve audio quality on your Android phone with Bluetooth or wired headphones",
-   "url": "https://www.engadget.com/2298724/how-to-improve-android-phone-audio-quality-with-bluetooth-wired-headphones/",
-   "source": "Engadget",
-   "section": "tech",
-   "publishedAt": "2026-10-31T12:45:00.000Z",
-   "summary": "Maximizing your listening experience on Android can get very complicated, but we'll guide you through settings and headphone choices to get you there."
-  },
-  {
-   "id": "d082a93ba7ad4c2c",
-   "title": "What happens when AI starts self-replicating?",
-   "url": "https://www.engadget.com/2302896/what-happens-when-ai-starts-self-replicating/",
-   "source": "Engadget",
-   "section": "ai",
-   "publishedAt": "2026-10-31T12:30:00.000Z",
-   "summary": "Anthropic warns that future is soon, but the threat is less novel than it seems."
-  },
-  {
-   "id": "a4b05da9a3d8b962",
-   "title": "The pros and cons of using an all-in-one desktop computer",
-   "url": "https://www.engadget.com/2298592/pros-and-cons-using-all-in-one-desktop-computer/",
-   "source": "Engadget",
-   "section": "tech",
-   "publishedAt": "2026-10-31T12:30:00.000Z",
-   "summary": "All-in-one (AIO) computers are more compact and easier to use than desktop setups, but they also trade simplicity for flexibility when it's time to upgrade."
-  },
-  {
-   "id": "6d104c2e28dadb5a",
-   "title": "This Microsoft 365 Family plan cloud storage change may leave you frustrated",
-   "url": "https://www.engadget.com/2301048/this-microsoft-365-family-plan-cloud-storage-change-may-leave-you-frustrated/",
-   "source": "Engadget",
-   "section": "tech",
-   "publishedAt": "2026-10-31T12:15:00.000Z",
-   "summary": "Your Microsoft 365 Family plan will transition to a new (smaller) shared storage model when you renew it."
-  },
-  {
-   "id": "8fffac7edb1368fb",
-   "title": "Touchscreens everywhere!",
-   "url": "https://www.theverge.com/tech/1023569/ipad-mini-alexa-photo-frame-readwise-installer",
-   "source": "The Verge",
-   "section": "tech",
-   "publishedAt": "2026-10-31T12:00:00.000Z",
-   "summary": "Hi, friends! Welcome to Installer No. 150, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Halloween, and also you can read all the old editions at the Installer homepage.) This week, I was in the Smoky Mountains in Tennessee on a family vacation. It…"
-  },
-  {
-   "id": "44e130f7d56f3100",
-   "title": "Here’s why you can’t shake those unhinged political texts",
-   "url": "https://www.theverge.com/policy/1023899/political-texts-midterm-elections",
-   "source": "The Verge",
-   "section": "tech",
-   "publishedAt": "2026-10-31T12:00:00.000Z",
-   "summary": "\"Its James Talarico. Can you please please please please pretty pretty please rush in even just $1?\" \"Who's working to elect James Talarico? Marxists.\" \"Wow! Wow! Wow! Mark Kelly just made a HUGE announcement!\" \"We asked Ben Verlander, MLB analyst and former Tigers prospect, to record a quick video…"
-  },
-  {
-   "id": "0ffc981dafc99d93",
-   "title": "Prospero: A new coding harness for a more civilized age",
-   "url": "https://nullprogram.com/blog/2026/10/31/",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T11:54:59.000Z",
-   "summary": "111 points · 65 comments"
-  },
-  {
-   "id": "392a3da1666e99e1",
-   "title": "Mystery of 60-Second Fluctuations in Power Grids Solved",
-   "url": "https://www.fz-juelich.de/en/news/archive/press-release/2026/mystery-of-60-second-fluctuations-in-power-grids-solved",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T11:53:47.000Z",
-   "summary": "111 points · 47 comments"
-  },
-  {
-   "id": "e22df4d5ef923385",
-   "title": "Seabirds racing home over the ocean can get jet-lagged",
-   "url": "https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged/",
-   "source": "Ars Technica",
-   "section": "tech",
-   "publishedAt": "2026-10-31T11:15:26.000Z",
-   "summary": "A long flight home from feeding grounds messes with birds' internal clocks."
-  },
-  {
-   "id": "95ff4fa43c8a0f69",
-   "title": "The FDA wants to pull its approval of a drug. It’s not so easy.",
-   "url": "https://arstechnica.com/science/2026/10/the-fda-wants-to-pull-its-approval-of-a-drug-its-not-so-easy/",
-   "source": "Ars Technica",
-   "section": "tech",
-   "publishedAt": "2026-10-31T11:02:34.000Z",
-   "summary": "The regulator says Tavneos was approved on the basis of manipulated study data. Should patients still have access to it?"
-  },
-  {
-   "id": "1592faed590ec8da",
-   "title": "Google joins OpenAI and Anthropic in promising new scraping controls",
-   "url": "https://www.engadget.com/2303225/google-openai-anthropic-ai-crawling-controls/",
-   "source": "Engadget",
-   "section": "ai",
-   "publishedAt": "2026-10-31T10:34:31.000Z",
-   "summary": "Google, OpenAI, Anthropic and Microsoft pledge to support a new common signal for robots.txt that blocks scraping for AI training."
-  },
-  {
-   "id": "b3aa3ecd4b471820",
-   "title": "We Took over ChatGPT Accounts",
-   "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-   "source": "Hacker News",
-   "section": "ai",
-   "publishedAt": "2026-10-31T10:30:11.000Z",
-   "summary": "180 points · 91 comments"
-  },
-  {
-   "id": "00420241e7b8ff9e",
-   "title": "Molly (Signal fork) has not been updated since 3 months and is vulnerable",
-   "url": "https://piefed.world/post/1503394",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T10:23:41.000Z",
-   "summary": "171 points · 118 comments"
-  },
-  {
-   "id": "bee6a342d8b9d165",
-   "title": "Serbia just elected the world's brainiest parliament",
-   "url": "https://www.science.org/content/article/serbia-just-elected-world-s-brainiest-parliament",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T10:21:30.000Z",
-   "summary": "99 points · 60 comments"
-  },
-  {
-   "id": "bac7adc721e3dfda",
-   "title": "One-minute frequency disturbances from synchronization in power systems",
-   "url": "https://www.nature.com/articles/s41560-026-02144-0",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T10:14:08.000Z",
-   "summary": "71 points · 29 comments"
-  },
-  {
-   "id": "a90ea19f99245ff2",
-   "title": "Show HN: I rebuilt my old canvas 3D library as a small WebGL 2 library – phoria2",
-   "url": "https://kevs3d.co.uk/phoria2/",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T09:49:42.000Z",
-   "summary": "42 points · 5 comments"
-  },
-  {
-   "id": "8ffc1903390567c9",
-   "title": "How long do you need to hold down the power button to turn off a PC?",
-   "url": "https://www.osnews.com/story/146273/how-long-do-you-need-to-hold-down-the-power-button-to-turn-off-a-pc/",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T08:43:32.000Z",
-   "summary": "21 points · 2 comments"
-  },
-  {
-   "id": "4d3f025126545114",
-   "title": "Switch Lowering in GCC",
-   "url": "https://xoranth.net/gcc-switch/",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T08:02:26.000Z",
-   "summary": "67 points · 6 comments"
-  },
-  {
-   "id": "3d6695d0ed9556e5",
-   "title": "'Pluribus' Season 2 Reportedly Starts Production Today",
-   "url": "https://www.macrumors.com/2026/10/31/pluribus-season-2-starts-production-today/",
-   "source": "MacRumors",
-   "section": "tech",
-   "publishedAt": "2026-10-31T06:41:45.000Z",
-   "summary": "Filming for the second season of Apple TV's \"Pluribus\" is expected to start today in Albuquerque, New Mexico, according to a report from Production List. The acclaimed sci-fi drama stars Rhea Seehorn and was created by Vince Gilligan. Its first season debuted on November 7, 2025, with a second…"
-  },
-  {
-   "id": "ce2dcd13d2da7a9e",
-   "title": "Digital Minimalism",
-   "url": "https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T06:16:36.000Z",
-   "summary": "66 points · 38 comments"
-  },
-  {
-   "id": "6827e24f4dfc4960",
-   "title": "iPhone 18 Pro Sales Surge in China, Offsetting Decline in U.S. and Japan",
-   "url": "https://www.macrumors.com/2026/10/31/iphone-18-pro-sales-surge-in-china/",
-   "source": "MacRumors",
-   "section": "tech",
-   "publishedAt": "2026-10-31T05:55:35.000Z",
-   "summary": "China is doing much of the heavy lifting for Apple's iPhone 18 Pro launch, with a 29% sales increase helping offset declines in the U.S. and Japan, according to Counterpoint Research. Combined global sales of the ‌iPhone 18 Pro‌ and ‌iPhone 18 Pro‌ Max rose 3.1% during their first three weeks of…"
-  },
-  {
-   "id": "42deaa37f0a9b52e",
-   "title": "Parchment Paper History: How We Got Paper Perfect for Baking (2019)",
-   "url": "https://tedium.co/2019/11/21/nonstick-parchment-paper-history/",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T04:31:06.000Z",
-   "summary": "24 points · 12 comments"
-  },
-  {
-   "id": "ca9d8f7ef8512936",
-   "title": "Pile-ins, payouts, and pacing pressure: the investors behind the VCs open up",
-   "url": "https://techcrunch.com/2026/10/30/pile-ins-payouts-and-pacing-pressure-the-investors-behind-the-vcs-open-up/",
-   "source": "TechCrunch",
-   "section": "tech",
-   "publishedAt": "2026-10-31T04:16:50.000Z",
-   "summary": "The money behind the money is thrilled, mostly."
-  },
-  {
-   "id": "39ea5f8caa77b137",
-   "title": "First response from the Project Suncatcher prototype satellite",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/",
-   "source": "Hacker News",
-   "section": "tech",
-   "publishedAt": "2026-10-31T03:54:00.000Z",
-   "summary": "6 points · 0 comments"
-  },
-  {
-   "id": "ed3aa8fcf0695101",
-   "title": "OpenAI raises less than half of $30B target",
-   "url": "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
-   "source": "Hacker News",
-   "section": "ai",
-   "publishedAt": "2026-10-31T03:22:44.000Z",
-   "summary": "70 points · 44 comments"
   }
  ]
 }
