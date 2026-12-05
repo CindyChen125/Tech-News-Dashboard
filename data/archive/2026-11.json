@@ -1,5 +1,995 @@
 [
  {
+  "id": "17e8b92440c116db",
+  "title": "Apple Announces a New Mac Sales Record",
+  "url": "https://www.macrumors.com/2026/11/05/apple-announces-a-new-mac-sales-record/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:52:37.000Z",
+  "summary": "On an earnings call earlier this week, Apple CEO John Ternus announced that the company sold more Macs in its 2026 fiscal year than any previous fiscal year. \"We have never sold more Macs in a fiscal year than we did this time, which is a truly remarkable testament to these incredible products,\" he…"
+ },
+ {
+  "id": "2b2c65b09e8921be",
+  "title": "MAHA lost bigly in the midterms—is it at death's door?",
+  "url": "https://arstechnica.com/health/2026/11/is-maha-dying-or-will-it-be-reborn-whats-next-after-crushing-midterm-losses/",
+  "source": "Ars Technica",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:49:41.000Z",
+  "summary": "RFK Jr.'s Make America Healthy Again movement was in trouble before voting began."
+ },
+ {
+  "id": "9d30f7b0aa09689e",
+  "title": "Paid $200 for Logic Pro? Apple Says You Won't Get This New Feature",
+  "url": "https://www.macrumors.com/2026/11/05/logic-pro-new-feature-requires-subscription/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:48:37.000Z",
+  "summary": "According to Apple's full release notes for version 13.0 of Logic Pro for Mac, released today, the new AI-powered Intelligent Assistant feature requires an Apple Creator Studio subscription for $12.99 per month or $129 per year. In other words, the feature is not available in the $199.99 one-time…"
+ },
+ {
+  "id": "e57f25289d162f48",
+  "title": "US government warns of ‘ongoing cyber threat’ amid mass hacks of industrial retail and military freezers",
+  "url": "https://techcrunch.com/2026/11/05/u-s-government-warns-of-ongoing-cyber-threat-amid-mass-hacks-of-industrial-retail-and-military-freezers/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:48:34.000Z",
+  "summary": "A joint U.S. government statement says the hacks are affecting the food, transportation, and healthcare industries after reports of global mass hacks."
+ },
+ {
+  "id": "373f981009e93331",
+  "title": "EA is bringing 25 classic PC games to Steam",
+  "url": "https://www.theverge.com/games/1023553/ea-classic-pc-games-steam-anniversary-edition",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:30:00.000Z",
+  "summary": "This Road Rash screenshot rules. | Image: EA Electronic Arts is launching 25 classic games on Steam, including \"Anniversary Editions\" of the motorcycle racer Road Rash and six Wing Commander titles. These Anniversary Editions preserve \"the original look, feel and creative intent of the game\" but…"
+ },
+ {
+  "id": "e278b41e70c89aeb",
+  "title": "Apple TV unveils return of hit comedy from Ted Lasso, Shrinking creator",
+  "url": "https://9to5mac.com/2026/11/05/apple-tv-unveils-return-of-hit-comedy-from-ted-lasso-shrinking-creator/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:23:55.000Z",
+  "summary": "Bad Monkey, an Apple TV comedy from the creator of Ted Lasso and Shrinking, returns soon for a new season. Here’s the just-released trailer for Bad Monkey season 2. more…"
+ },
+ {
+  "id": "e02d038d7bce9147",
+  "title": "I deleted all my SSH keys",
+  "url": "https://blog.infected.systems/posts/2026-11-03-i-deleted-all-my-ssh-keys/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:17:51.000Z",
+  "summary": "117 points · 38 comments"
+ },
+ {
+  "id": "0c7ec0bd084d97bf",
+  "title": "Anthropic upgrades Claude with new Personal Finance feature",
+  "url": "https://9to5mac.com/2026/11/05/anthropic-upgrades-claude-with-new-personal-finance-feature/",
+  "source": "9to5Mac",
+  "section": "ai",
+  "publishedAt": "2026-11-05T18:14:22.000Z",
+  "summary": "Having the right context is what makes AI tools useful. Anthropic just launched the ability to securely use personal finance data with Claude. The company emphasizes that the feature is read-only and can’t take financial actions. more…"
+ },
+ {
+  "id": "183cd7e294b63fef",
+  "title": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
+  "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T18:02:27.000Z",
+  "summary": "OpenAI president Greg Brockman says the company could be ready to go public in 2027, pointing to accelerating enterprise revenue and a turnaround in its business."
+ },
+ {
+  "id": "8c77df0cf3c8a8fb",
+  "title": "Claude AI can plug directly into your bank account",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
+  "source": "The Verge",
+  "section": "ai",
+  "publishedAt": "2026-11-05T18:00:00.000Z",
+  "summary": "Anthropic has a new pitch for managing your personal finances: let Claude do it instead, with a new Personal Finance feature that connects it to your bank and card accounts via the Plaid bank bridging platform. You can ask the chatbot \"where did my money go this month,\" for example, and it'll…"
+ },
+ {
+  "id": "d719e903db1a729f",
+  "title": "The ex-Secret Service agent who flipped a hacker is now raising a second $250M cybersecurity fund",
+  "url": "https://techcrunch.com/2026/11/05/the-ex-secret-service-agent-who-flipped-a-hacker-is-now-raising-a-second-250m-cybersecurity-fund/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T18:00:00.000Z",
+  "summary": "Stephen Ward, a former Secret Service agent and Home Depot CISO, is preparing a second fund of roughly $250 million for Brightmind Partners."
+ },
+ {
+  "id": "d3b627e71fd9dc52",
+  "title": "Claude can now analyze your spending with its new Personal Finance tool",
+  "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T18:00:00.000Z",
+  "summary": "With Personal Finance in Claude, users can connect their bank and card accounts through Plaid and ask questions about their finances."
+ },
+ {
+  "id": "d399d3e5ac532c53",
+  "title": "Now Claude can help with your finances too",
+  "url": "https://www.engadget.com/2307936/now-claude-can-help-with-your-finances-too/",
+  "source": "Engadget",
+  "section": "ai",
+  "publishedAt": "2026-11-05T18:00:00.000Z",
+  "summary": "But just like with ChatGPT, should you?"
+ },
+ {
+  "id": "3de9c0a569e234e9",
+  "title": "iPhone Duo just got a new accessibility feature in iOS 27.3 beta",
+  "url": "https://www.engadget.com/2308154/iphone-duo-new-accessibility-feature-ios-27-3-beta-reachability/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:59:50.000Z",
+  "summary": "Reachability helps make it easier to use the foldable with one hand."
+ },
+ {
+  "id": "4ef4fc38867cb848",
+  "title": "Harbinger raises $240M after expanding into defense",
+  "url": "https://techcrunch.com/2026/11/05/harbinger-raises-240m-after-expanding-into-defense/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:52:44.000Z",
+  "summary": "The Los Angeles-based startup has now raised more than $650 million, and is working on electric trucks, emergency vehicles, and a driverless platform for the military."
+ },
+ {
+  "id": "07890da0469b6f33",
+  "title": "‘Total repudiation’: The blue wave is about to hit AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1026927/total-repudiation-the-blue-wave-is-about-to-hit-ai",
+  "source": "The Verge",
+  "section": "ai",
+  "publishedAt": "2026-11-05T17:51:52.000Z",
+  "summary": "On Tuesday night, Democrats made history as they took control of the House and the Senate, and a blue wave swept through traditionally red and swing states - with the nation's first Black woman governor elected in Georgia, the country's first Native American woman governor elected in New Mexico…"
+ },
+ {
+  "id": "0fe6ded5b650e04f",
+  "title": "Gamers go to ridiculous lengths to \"improve\" GTA VI with Nvidia's DLSS 5",
+  "url": "https://arstechnica.com/gaming/2026/11/gamers-go-to-ridiculous-lengths-to-improve-gta-vi-with-nvidias-dlss-5/",
+  "source": "Ars Technica",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:40:27.000Z",
+  "summary": "Using a capture card and open source software to run PS5 video through a PC GPU."
+ },
+ {
+  "id": "e0d3c083c38c48a5",
+  "title": "Instagram's Edits Video Editor is Now Available on Mac",
+  "url": "https://www.macrumors.com/2026/11/05/instagram-edits-mac/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:36:32.000Z",
+  "summary": "Instagram today expanded its Edits video editing app to the Mac. Edits for Mac is intended for larger projects that benefit from a big screen and the control of a mouse and keyboard. The app includes Instagram's licensed and royalty-free audio libraries, sound and video effects, and unlimited…"
+ },
+ {
+  "id": "1f7690abb4c74968",
+  "title": "Ember’s smallest self-heating mug is on sale for just $33",
+  "url": "https://www.theverge.com/gadgets/1027689/ember-cup-6-ounce-woot-kitchen-sale-deal",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:34:23.000Z",
+  "summary": "We’ve been fans of Ember’s temperature-controlled mugs for years, though given the price tag, we admit that they’re somewhat of a luxury purchase. Thankfully, if you’ve been looking for a more affordable option, Woot is selling the Ember Cup in black for $32.99 ($67 off) with a 90-day warranty…"
+ },
+ {
+  "id": "964c899e073004b4",
+  "title": "TikTok launched a dedicated TikTok Shop app",
+  "url": "https://www.theverge.com/tech/1027772/tiktok-shop-app",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:27:36.000Z",
+  "summary": "TikTok has released a standalone app for TikTok Shop in a few countries, as spotted by social media consultant Matt Navarra. According to its App Store listing, the TikTok Shop app offers: - Personalized picks inspired by your interests - LIVE streams & short videos to see products in action -…"
+ },
+ {
+  "id": "ff42432515ecb0af",
+  "title": "Nintendo says it’s not planning another Switch 2 price hike",
+  "url": "https://www.theverge.com/games/1027757/nintendo-switch-2-price-hike-plans-ram",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:24:39.000Z",
+  "summary": "Nintendo president Shuntaro Furukawa said during the company's latest earnings call that it's \"not considering additional changes\" to the Switch 2's price, Reuters reports. The Switch 2 got a $50 price hike earlier this year, bringing its starting price up to $499. Nintendo said in Thursday's…"
+ },
+ {
+  "id": "8a70214869da4355",
+  "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
+  "url": "https://github.com/rivet-dev/rivet",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:17:42.000Z",
+  "summary": "55 points · 29 comments"
+ },
+ {
+  "id": "647759518a22a329",
+  "title": "Food delivery startup Wonder files for IPO as it explores its next big bite",
+  "url": "https://techcrunch.com/2026/11/05/food-delivery-startup-wonder-files-for-ipo-as-it-explores-its-next-big-bite/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:11:48.000Z",
+  "summary": "Following years of fundraising, acquisitions, and expansion, food delivery startup Wonder is moving closer to becoming a publicly traded company."
+ },
+ {
+  "id": "1bc301c4b3366bb8",
+  "title": "Prevent Siri and Search From Accessing Specific iPhone Apps",
+  "url": "https://www.macrumors.com/how-to/stop-siri-search-accessing-iphone-apps/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T17:10:37.000Z",
+  "summary": "In iOS 27.2, Apple has a new settings menu that lets you choose which apps Siri, Search, and suggestions can access, all from one list. Here's what's changed and how to use the new menu. With iOS 27.2, Apple has replaced the old App Access controls with a redesigned Excluded Apps feature that makes…"
+ },
+ {
+  "id": "84da4595d4529691",
+  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+  "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+  "source": "Google DeepMind",
+  "section": "ai",
+  "publishedAt": "2026-11-05T17:05:16.000Z",
+  "summary": ""
+ },
+ {
+  "id": "bcbb7f6a2504cbd5",
+  "title": "Bild AI (YC W25) Is Hiring Founding Product Engineers",
+  "url": "https://www.ycombinator.com/companies/bild-ai/jobs",
+  "source": "Hacker News",
+  "section": "ai",
+  "publishedAt": "2026-11-05T17:01:23.000Z",
+  "summary": "0 points · 0 comments"
+ },
+ {
+  "id": "a86f7d47556f61af",
+  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+  "source": "Google AI",
+  "section": "ai",
+  "publishedAt": "2026-11-05T17:00:00.000Z",
+  "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing."
+ },
+ {
+  "id": "0c619408f9bcc734",
+  "title": "Australian universities are creating AI-native graduates",
+  "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+  "source": "OpenAI",
+  "section": "ai",
+  "publishedAt": "2026-11-05T17:00:00.000Z",
+  "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce."
+ },
+ {
+  "id": "a847513a51e08c2f",
+  "title": "Window Sweaters",
+  "url": "https://github.com/saragordic/window-sweaters",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:50:14.000Z",
+  "summary": "173 points · 65 comments"
+ },
+ {
+  "id": "490865e9f410771e",
+  "title": "tvOS 27.2 adds new Apple TV 4K setting that’s an instant favorite",
+  "url": "https://9to5mac.com/2026/11/05/tvos-27-2-adds-new-apple-tv-4k-setting-ive-been-loving/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:48:23.000Z",
+  "summary": "tvOS 27.2 launched last week as the latest software update for Apple TV 4K, and it includes a new setting I’m a big fan of: Shuffle for screen savers. more…"
+ },
+ {
+  "id": "9f0f372e09bb60a7",
+  "title": "Deals: HomeView, AirPods Pro 3, Apple Watch Ultra 4, Hue Bridge Pro bundle, MacBook Air $200 off, more",
+  "url": "https://9to5mac.com/2026/11/05/deals-homeview-airpods-pro-3-apple-watch-ultra-4-macbook/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:34:18.000Z",
+  "summary": "The ongoing Apple HomeView pre-order discount and AirPods Pro 3 at $50 off, the venerable 2026 Apple Polishing Cloth is now back in-stock at $9 Prime shipped – perfect Apple stocking stuffer. We are also now tracking Apple Watch Ultra 4 with the Translucent Gray Ocean Band down at nearly $100 off…"
+ },
+ {
+  "id": "bd919a929d3e4717",
+  "title": "Lyft's new subscription bundles in DoorDash's DashPass for $10 per month",
+  "url": "https://www.engadget.com/2307946/lyfts-new-subscription-bundles-in-doordashs-dashpass-for-dollar10-per-month/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:29:38.000Z",
+  "summary": "DashPass members can get Lyft Go at no extra cost."
+ },
+ {
+  "id": "79404de658f9344a",
+  "title": "My psychophysics as a bilateral cochlear implant user",
+  "url": "https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:21:12.000Z",
+  "summary": "142 points · 41 comments"
+ },
+ {
+  "id": "a9a927a51f863a23",
+  "title": "The Stacks Project, Formalized in Lean",
+  "url": "https://axiommath.ai/research/the-stacks-project-formalized/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:16:59.000Z",
+  "summary": "55 points · 11 comments"
+ },
+ {
+  "id": "747c16c19b548043",
+  "title": "Axiom Math wants to keep AI slop out of mathematics",
+  "url": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T16:16:45.000Z",
+  "summary": "As AI floods math with unchecked proofs, Axiom Math is betting on verification. The startup’s AI agents just formally verified the Stacks Project, one of the field’s biggest libraries."
+ },
+ {
+  "id": "f182ccd26d116218",
+  "title": "iOS 27.3 gives Apple One’s high-end tier a compelling upgrade",
+  "url": "https://9to5mac.com/2026/11/05/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:08:21.000Z",
+  "summary": "iOS 27.3 is coming next month and is packed with new features, including some that make Apple One Premier more compelling than ever. more…"
+ },
+ {
+  "id": "f4f087d1e88139d0",
+  "title": "Motorola Signature 27 with GrapheneOS support",
+  "url": "https://motorolanews.com/motorola-signature-27-2/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:01:34.000Z",
+  "summary": "328 points · 222 comments"
+ },
+ {
+  "id": "fc5ade11986ecd79",
+  "title": "Sony's MDR-3R wired headphones are steeped in retro aesthetics",
+  "url": "https://www.engadget.com/2304149/sony-mdr-3r-wired-headphones-are-steeped-in-retro-aesthetics/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:00:00.000Z",
+  "summary": "Sony has refreshed a headphone design that dates back to 1979."
+ },
+ {
+  "id": "869c943d337d1aa5",
+  "title": "Instagram's Edits is now on desktop as a Mac app",
+  "url": "https://www.engadget.com/2307169/instagrams-edits-is-now-on-desktop-as-a-mac-app/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T16:00:00.000Z",
+  "summary": "Meta's CapCut competitor already has more than 50 million users."
+ },
+ {
+  "id": "fa81d256ae0c4e52",
+  "title": "Statehouse wins give Democrats new power to push clean energy",
+  "url": "https://arstechnica.com/science/2026/11/statehouse-wins-give-democrats-new-power-to-push-clean-energy/",
+  "source": "Ars Technica",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:59:51.000Z",
+  "summary": "Democrats erased the GOP’s trifecta edge and gained new power over energy policy."
+ },
+ {
+  "id": "cc4b33bdb0651bee",
+  "title": "Best Early Black Friday Deals on iPhone 18 Pro and iPhone Duo",
+  "url": "https://www.macrumors.com/2026/11/05/early-black-friday-deals-iphone/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:56:33.000Z",
+  "summary": "Cellular carriers have always offered big savings on the newest iPhone models during the holidays, and Black Friday 2026 sales have kicked off at AT&T and T-Mobile, as well as Best Buy. Right now we're tracking notable offers on the iPhone 18 Pro, iPhone 18 Pro Max, and iPhone Duo. For even more…"
+ },
+ {
+  "id": "dd60123c6ca987f2",
+  "title": "Show HN: Stroq – a local audit of what your coding agent did and why",
+  "url": "https://github.com/AGGIB/Stroq",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:54:41.000Z",
+  "summary": "47 points · 10 comments"
+ },
+ {
+  "id": "b6190810072b1c7b",
+  "title": "Bluesky hit peak usage for the year on Election Night",
+  "url": "https://techcrunch.com/2026/11/05/bluesky-hit-peak-usage-for-the-year-on-election-night/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:44:58.000Z",
+  "summary": "Bluesky CEO Toni Schneider said posts and likes doubled during to the U.S. midterm elections on Tuesday."
+ },
+ {
+  "id": "4b31e6ce8f0a6853",
+  "title": "Zipline hits $21.5B valuation as Walmart expands bet on drone delivery",
+  "url": "https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:40:34.000Z",
+  "summary": "Zipline raised $1.5 billion and ramped up its partnership with Walmart."
+ },
+ {
+  "id": "b7fe9012ec64bbe8",
+  "title": "MacBook Pro PROLED XDR Reviews Are In: Is the Touchscreen Worth It?",
+  "url": "https://www.macrumors.com/2026/11/05/macbook-pro-proled-xdr-reviews/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:35:13.000Z",
+  "summary": "The first reviews of the new 14-inch and 16-inch MacBook Pro models with PROLED XDR displays have been published ahead of the laptops launching on Friday. One of the key new features is a touchscreen. Is it worth it, though? Here's what reviews say. The Verge's David Pierce said that, in his…"
+ },
+ {
+  "id": "dfdeb5dfac739b07",
+  "title": "TikTok quietly launches a standalone TikTok Shop app",
+  "url": "https://techcrunch.com/2026/11/05/tiktok-quietly-launches-a-standalone-tiktok-shop-app/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:33:58.000Z",
+  "summary": "The app will offer personalized product recommendations, shopping through live streams and short-form videos, app-exclusive deals, in-app checkout, order tracking and customer support."
+ },
+ {
+  "id": "30df9c863e36fb5d",
+  "title": "Apple Creator Studio App Updates Rolling Out, Starting With Logic Pro",
+  "url": "https://www.macrumors.com/2026/11/05/apples-creator-studio-updates-start-rolling-out/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:33:04.000Z",
+  "summary": "Apple today began rolling out the Creator Studio updates that it announced last month. For example, both the Creator Studio version and standalone version of the Logic Pro app for the Mac were updated today. It is our understanding that Pixelmator Pro will also be updated today, with more apps in…"
+ },
+ {
+  "id": "e90d041951a1b505",
+  "title": "We can do better than line-buffered output",
+  "url": "https://nullprogram.com/blog/2026/11/05/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:25:22.000Z",
+  "summary": "74 points · 6 comments"
+ },
+ {
+  "id": "9bc4d320cbd2fba6",
+  "title": "Yes, You Can Pass a Nuclear Missile Driving on Interstate 80 Through Wyoming",
+  "url": "https://cowboystatedaily.com/2026/11/04/yes-you-can-pass-a-nuclear-missile-driving-on-interstate-80-through-wyoming/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:22:18.000Z",
+  "summary": "19 points · 4 comments"
+ },
+ {
+  "id": "e17ba6ae3c756a21",
+  "title": "Dropbox acquires Tigris Data for $350M to bolster its AI infrastructure",
+  "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T15:19:05.000Z",
+  "summary": "The deal is expected to support the development of DBX Agent Cloud, a new storage platform aimed at developers building AI models and agents."
+ },
+ {
+  "id": "7ea11de100f7bd06",
+  "title": "iPhone Duo durability tested on unfolding livestream, now over 260,000 folds",
+  "url": "https://9to5mac.com/2026/11/05/iphone-duo-durability-tested-on-unfolding-livestream-now-over-260000-folds/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:10:50.000Z",
+  "summary": "CNET built a ‘Fold-a-Phone’ machine that’s been constantly folding and unfolding iPhone Duo for over a week to test durability, while livestreaming daily. Here’s how it’s going. more…"
+ },
+ {
+  "id": "985236d2b76833c1",
+  "title": "Mizu – zero-copy parallel R and Python over shared memory",
+  "url": "https://github.com/shikokuchuo/pymizu",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:09:04.000Z",
+  "summary": "31 points · 2 comments"
+ },
+ {
+  "id": "1404be1af4b0e922",
+  "title": "Apple Creator Studio gets powerful new AI features using OpenAI models [U: Now available]",
+  "url": "https://9to5mac.com/2026/11/05/apple-creator-studio-gets-powerful-new-ai-features-using-openai-models/",
+  "source": "9to5Mac",
+  "section": "ai",
+  "publishedAt": "2026-11-05T15:03:24.000Z",
+  "summary": "Apple Creator Studio updates were announced late last month, with what the company describes as “powerful new AI features” using a combination of Apple Intelligence and OpenAI models. At the time, Apple didn’t give a specific availability date beyond sometime in November, but the updates are…"
+ },
+ {
+  "id": "378285c255a38a9a",
+  "title": "Early Black Friday Accessory Deals at Amazon Include TVs, Headphones, and Charging Devices",
+  "url": "https://www.macrumors.com/2026/11/05/early-black-friday-accessory-deals/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:02:22.000Z",
+  "summary": "Earlier this week we highlighted some of the best early Black Friday Apple deals, and today we're focusing on third-party accessory markdowns available to purchase right now on Amazon. In this article you'll find all the best accessories for charging, smart homes, smartphones, and more. Note…"
+ },
+ {
+  "id": "c8474c8dcaadee3a",
+  "title": "The hidden supply chain costs of the AI boom",
+  "url": "https://www.theverge.com/podcast/1024438/willy-shih-supply-chain-ai-chips-ram-where-does-my-stuff-come-from-book",
+  "source": "The Verge",
+  "section": "ai",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "Today, I’m talking with Willy Shih, an economist, a professor of management practice at Harvard Business School, and the author of the upcoming book, Where Does My Stuff Come From? The Powerful Economics Behind Global Supply Chains. Willy is one of my all-time favorite Decoder guests — his way of…"
+ },
+ {
+  "id": "177affd8b2095f74",
+  "title": "WhatsApp will let you invite friends to events who aren’t on the app",
+  "url": "https://www.theverge.com/tech/1027412/whatsapp-events-invite-outside-app",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "WhatsApp is rolling out a new feature that allows you to invite friends and family members to events in the app - even if they don't have the messenger installed. When you create an event in WhatsApp, you can share a link with a friend or family member without the app, and they can still view all…"
+ },
+ {
+  "id": "2f50212791223b6b",
+  "title": "You can post AI music straight to SoundCloud from ElevenLabs",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1027427/ai-music-soundcloud-elevenlabs",
+  "source": "The Verge",
+  "section": "ai",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "BERLIN, GERMANY - JANUARY 16: In this photo illustration the logo of the music streaming service SoundCloud is displayed on a smartphone on January 16, 2019 in Berlin, Germany. (Photo by Thomas Trutschel/Photothek via Getty Images) | Photothek via Getty Images After partnering with Moises earlier…"
+ },
+ {
+  "id": "2192194f20354931",
+  "title": "You can edit your videos with AI on Instagram’s new desktop Edits app",
+  "url": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
+  "source": "The Verge",
+  "section": "ai",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "Instagram's standalone video editing app is now available on macOS, where you can plug in your AI agent of choice to assemble your videos. Instagram's Matthew Simari, head of product management for Edits, said in an interview with The Verge, \"One of the things we're releasing with Edits Desktop is…"
+ },
+ {
+  "id": "5ce2fce514cd2395",
+  "title": "Instagram brings Edits to desktop to take on CapCut",
+  "url": "https://techcrunch.com/2026/11/05/instagram-brings-edits-to-desktop-to-take-on-capcut/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "The move puts Edits in more direct competition with ByteDance's CapCut, the video-editing app Meta sought to challenge when it launched Edits last year."
+ },
+ {
+  "id": "bb8f2f703b52c893",
+  "title": "ElevenLabs now lets users publish AI-generated music directly on SoundCloud",
+  "url": "https://techcrunch.com/2026/11/05/elevenlabs-now-lets-users-publish-ai-generated-music-directly-on-soundcloud/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "ElevenLabs said more than 25 million tracks have been generated using its music models."
+ },
+ {
+  "id": "99c3b88860fe4855",
+  "title": "WhatsApp is taking on Partiful with expanded Events feature",
+  "url": "https://www.engadget.com/2307395/whatsapp-is-taking-on-partiful-with-expanded-events-feature/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "The change will allow invites to be sent to guests without WhatsApp accounts."
+ },
+ {
+  "id": "dd72bff8d3df4845",
+  "title": "WhatsApp adds shareable event invites and a new Events hub",
+  "url": "https://9to5mac.com/2026/11/05/whatsapp-adds-shareable-event-invites-and-a-new-events-hub/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "WhatsApp is rolling out an update to Events just in time for holiday get-togethers. Guests can open an invite link, see the event details, and RSVP without creating a WhatsApp account or downloading the app. more…"
+ },
+ {
+  "id": "9ed2acca4ba97552",
+  "title": "Instagram launches Edits for Mac with multi-track video editing and 4K exports",
+  "url": "https://9to5mac.com/2026/11/05/instagram-launches-edits-for-mac-with-multi-track-video-editing-and-4k-exports/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T15:00:00.000Z",
+  "summary": "Instagram users can now download a Mac version of Edits, the company’s free video editing app, with multi-track editing, advanced color grading tools, direct publishing to Instagram, and 4K exports. Here are the details. more…"
+ },
+ {
+  "id": "150cd0279829ecc4",
+  "title": "Image of Our Satellite-Choked Night Skies",
+  "url": "https://kottke.org/26/11/stunning-image-of-our-satellite-choked-night-skies",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:49:07.000Z",
+  "summary": "49 points · 37 comments"
+ },
+ {
+  "id": "134dd360224f73e2",
+  "title": "Alpine Linux Security advisory: OpenSSH-server password authentication bypass",
+  "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:44:20.000Z",
+  "summary": "67 points · 3 comments"
+ },
+ {
+  "id": "9a1e2f67acfb1316",
+  "title": "Aina’s smart ring has a screen, a joystick and a mic so you can talk to AI agents",
+  "url": "https://techcrunch.com/2026/11/05/ainas-smart-ring-has-a-screen-a-joystick-and-a-mic-so-you-can-talk-to-ai-agents/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T14:42:00.000Z",
+  "summary": "Aina's ring can also take calls and help you dictate notes on your Mac."
+ },
+ {
+  "id": "fef13a14776214c9",
+  "title": "September in Servo: <progress>, rounded rectangles, and more",
+  "url": "https://servo.org/blog/2026/11/05/september-in-servo/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:34:18.000Z",
+  "summary": "24 points · 3 comments"
+ },
+ {
+  "id": "8a9756dee5ec836c",
+  "title": "Tech is about to get hammered in Congress",
+  "url": "https://www.theverge.com/policy/1027430/democratic-control-congress-tech-policy",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:11:27.000Z",
+  "summary": "Tech CEO hearings. Tougher AI and data center guardrails. Investigations of Elon Musk's DOGE cuts. The gates are open for Democrats once they regain control of committee gavels come January after a historic win of majorities in both the House and Senate on Tuesday. \"LAWYER UP,\" the top Democrat on…"
+ },
+ {
+  "id": "f7c363b4aeca2a51",
+  "title": "The X-70 is NASA’s next experimental X-plane",
+  "url": "https://www.theverge.com/tech/1027426/nasa-experimental-x-70-fractal-aircraft",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:10:12.000Z",
+  "summary": "Yesterday NASA announced the latest addition to its X-series of experimental aircraft that have included the Bell X-1 that first broke the sound barrier nearly 80 years ago, and the more recent X-59 quiet supersonic demonstrator. The new X-70 Fractal is designed to be a \"high-performance, highly…"
+ },
+ {
+  "id": "66b091650515d2e3",
+  "title": "MCP Explained",
+  "url": "https://mcp-explained.com/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:08:35.000Z",
+  "summary": "83 points · 32 comments"
+ },
+ {
+  "id": "4fbbf967f5b1b62e",
+  "title": "Show HN: Waymark – A workflow engine that compiles jobs instead of replaying",
+  "url": "https://github.com/piercefreeman/waymark",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:06:31.000Z",
+  "summary": "15 points · 1 comments"
+ },
+ {
+  "id": "2731464d66ce39ef",
+  "title": "MacBook Pro with PROLED XDR Display review: A lot more than touch",
+  "url": "https://9to5mac.com/2026/11/05/macbook-pro-with-proled-xdr-display-touch-review/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:09.000Z",
+  "summary": "Apple unveiled the MacBook Pro with PROLED XDR Display last week, and it brings some of the biggest changes to the Mac in years. There’s a tandem OLED screen, a significantly lighter design, and the long-awaited addition of touch. Oh, and the Apple logo glows again. Here’s what it’s like actually…"
+ },
+ {
+  "id": "4a990078d012ab3c",
+  "title": "The touchscreen MacBook Pro is a winner",
+  "url": "https://www.theverge.com/tech/1026570/apple-macbook-pro-proled-xdr-display-review",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "You can look, and you can touch. (Note: all the photos in this review are of the 16-inch PROLED Pro.) | Photo: Owen Grove / The Verge I keep forgetting the MacBook Pro with PROLED XDR Display has a touchscreen. I've been testing this new laptop, one of the most impressive Apple has ever created…"
+ },
+ {
+  "id": "680a10fde2d666eb",
+  "title": "The new iMac is a good desktop computer that needs a redesign",
+  "url": "https://www.theverge.com/tech/1027177/2026-imac-m6-review",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "The 2026 iMac. I'm a simple guy. I usually work from my MacBook Neo wherever I end up sitting in my house. And while I have monitors, mice, and keyboards to plug it into, I often end up leaning over the MacBook and doing none of that. I rarely even sit at my office desk, which has done wonders for…"
+ },
+ {
+  "id": "d54b8fe0c0d8587a",
+  "title": "The M6 MacBook Pro is probably the last of its kind",
+  "url": "https://www.theverge.com/tech/1027250/m6-macbook-pro-review",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "Pictured: a great screen, best-in-class laptop, fine keyboard, and a very comfortable blanket (sold separately). | Photo: Nathan Edwards / The Verge On November 6th, Apple will release an all-new MacBook Pro. It's thinner and lighter and has a beautiful OLED touchscreen. It is very likely what…"
+ },
+ {
+  "id": "891cedbe5a9429e9",
+  "title": "RadianX promises solar-powered devices that never need charging",
+  "url": "https://techcrunch.com/2026/11/05/radianx-promises-solar-powered-devices-that-never-need-charging/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "Today’s portable devices are too hungry to run on traditional solar panels, but RadianX says its perovskite cells promise to make charging obsolete in some cases."
+ },
+ {
+  "id": "cfee38dcc23a2dd6",
+  "title": "Box taps Nvidia’s Nemotron for new agent-first content retrieval system",
+  "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "The system can supposedly answer queries four times faster, with 20% fewer errors and 90% fewer tokens used."
+ },
+ {
+  "id": "efa11bc665c71bb7",
+  "title": "2027 Chevrolet Silverado 1500 First Drive: Big displays meet big V8s",
+  "url": "https://www.engadget.com/2304128/2027-chevrolet-silverado-1500-first-drive/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "Chevy's new Silverado needs a few updates before it's ready for prime time."
+ },
+ {
+  "id": "64eb1ee586585e96",
+  "title": "Apple iMac M6 review: Faster, more expensive and deeply in need of a refresh",
+  "url": "https://www.engadget.com/2307246/apple-imac-m6-review/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "Most buyers would be better off with a Mac mini and a bigger external display."
+ },
+ {
+  "id": "5f4a48531efdc30d",
+  "title": "MacBook Pro with PROLED XDR Display review: Lighter, brighter, but the touchscreen doesn't add much",
+  "url": "https://www.engadget.com/2307215/apple-macbook-pro-with-proled-xdr-display-review/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "Apple's touchscreen laptop is a notable evolution of the MacBook Pro at a much higher price."
+ },
+ {
+  "id": "e2b1e69f4798dec8",
+  "title": "MacBook Pro M6 review: A slight upgrade, but still the most accessible MacBook Pro",
+  "url": "https://www.engadget.com/2307614/apple-macbook-pro-m6-review/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T14:00:00.000Z",
+  "summary": "The M6 MacBook Pro is more of the same, but that's still pretty great."
+ },
+ {
+  "id": "acb69ddc8f1b2685",
+  "title": "Finding Xanadu: Inside a JRPG classic translation 15 years in the making",
+  "url": "https://readonlymemo.com/legend-of-xanadu-pc-engine-fan-translation-interview-making-of/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:44:07.000Z",
+  "summary": "34 points · 2 comments"
+ },
+ {
+  "id": "a8fe3ac9fd9c5dfa",
+  "title": "I wish tech companies knew more about me",
+  "url": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:40:52.000Z",
+  "summary": "46 points · 28 comments"
+ },
+ {
+  "id": "7dc6fb96a4a6ce6a",
+  "title": "Nintendo Switch games running natively on Apple TV using Claude Code port",
+  "url": "https://9to5mac.com/2026/11/05/nintendo-switch-games-running-natively-on-apple-tv-using-claude-code-port/",
+  "source": "9to5Mac",
+  "section": "ai",
+  "publishedAt": "2026-11-05T13:07:49.000Z",
+  "summary": "A Redditor has just released an open-source project allowing Switch and Switch 2 games to run natively on Apple TV. So far, both Super Mario Odyssey and Animal Crossing: New Horizons are running, with work ongoing on The Legend of Zelda: Tears of the Kingdom … more…"
+ },
+ {
+  "id": "1a7a6d8ef3c68046",
+  "title": "Show HN: Firenook – Firebase emulators in Rust: 40× faster writes, 10× less RAM",
+  "url": "https://firenook.dev/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:07:29.000Z",
+  "summary": "32 points · 4 comments"
+ },
+ {
+  "id": "d23a5c28dada50cc",
+  "title": "Discord is ditching Electron and its new app uses less RAM",
+  "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:05:28.000Z",
+  "summary": "144 points · 110 comments"
+ },
+ {
+  "id": "4fc9be493ca1c6b6",
+  "title": "Motorola's new Signature 27 has it all if you can stomach the $1,600 price tag",
+  "url": "https://arstechnica.com/gadgets/2026/11/motorolas-new-signature-27-has-it-all-if-you-can-stomach-the-1600-price-tag/",
+  "source": "Ars Technica",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:00:56.000Z",
+  "summary": "It has all the bells and whistles (and cameras)."
+ },
+ {
+  "id": "9e0a4b12e54f4899",
+  "title": "Download your favourite YouTube videos",
+  "url": "https://criminallyvulgar.dev/you-should-absolutely-download-your-favourite-youtube-videos/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:00:11.000Z",
+  "summary": "50 points · 24 comments"
+ },
+ {
+  "id": "503474284fe4c84a",
+  "title": "Spotify is coming to United Airlines seatbacks — with help from Starlink",
+  "url": "https://www.theverge.com/transportation/1026472/united-seatback-spotify-app-starlink-wifi",
+  "source": "The Verge",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:00:00.000Z",
+  "summary": "United has built a custom, native Spotify app for seatback displays, allowing passengers to log directly in to their personal accounts and stream their own libraries, playlists, and video podcasts while flying 35,000 feet in the air. The new integration is being powered by Starlink's satellite…"
+ },
+ {
+  "id": "ecaf75ed2b6dafbd",
+  "title": "A YC startup is putting $1M behind five unsolved materials science problems for AI",
+  "url": "https://techcrunch.com/2026/11/05/a-yc-startup-is-putting-1m-behind-five-unsolved-materials-science-problems-for-ai/",
+  "source": "TechCrunch",
+  "section": "ai",
+  "publishedAt": "2026-11-05T13:00:00.000Z",
+  "summary": "Discovered Materials, a months-old YC startup that uses AI to find chip materials, is offering $200,000 for each solution to five open materials science problems."
+ },
+ {
+  "id": "11ac5b282fc3aab3",
+  "title": "Spotify is coming to United's seatback screens",
+  "url": "https://www.engadget.com/2307393/spotify-is-coming-to-uniteds-seatback-screens/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T13:00:00.000Z",
+  "summary": "The streaming service's entire library of content will be available in the air."
+ },
+ {
+  "id": "f8f23a44d8675317",
+  "title": "Siri AI Waitlist Now Limited to Times of 'High Demand,' Says Apple",
+  "url": "https://www.macrumors.com/2026/11/05/siri-ai-waitlist-limited-times-high-demand-apple/",
+  "source": "MacRumors",
+  "section": "ai",
+  "publishedAt": "2026-11-05T12:54:10.000Z",
+  "summary": "Apple has largely stopped making users join a waitlist to access its Siri AI assistant. According to an updated Apple support document, Siri AI \"will begin to download automatically\" once users opt in, but the waitlist is now reserved \"during time of high demand,\" and wait times can vary…"
+ },
+ {
+  "id": "f345be73addb101a",
+  "title": "Obscure audio codec is a perfect fit for the N64",
+  "url": "https://phoboslab.org/log/2026/11/n64-ulc-codec",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:51:48.000Z",
+  "summary": "41 points · 0 comments"
+ },
+ {
+  "id": "413882b403706c23",
+  "title": "Vivaldi 8.3 for Desktop: make bad ads sad",
+  "url": "https://vivaldi.com/blog/vivaldi-on-desktop-8-3/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:39:12.000Z",
+  "summary": "30 points · 31 comments"
+ },
+ {
+  "id": "eb907d837cc86d9d",
+  "title": "OpenAI says it will protect local resources and report on the impact of its data centers",
+  "url": "https://www.engadget.com/2307590/openai-says-it-will-protect-local-resources-and-report-on-the-impact-of-its-data-centers/",
+  "source": "Engadget",
+  "section": "ai",
+  "publishedAt": "2026-11-05T12:37:38.000Z",
+  "summary": "OpenAI claims its new pledges were in the works before Americans voted strongly against the data center boom."
+ },
+ {
+  "id": "acf68829bde8cf47",
+  "title": "HomeView will support third-party AI chatbots, suggests code",
+  "url": "https://9to5mac.com/2026/11/05/homeview-will-support-third-party-ai-chatbots-suggests-code/",
+  "source": "9to5Mac",
+  "section": "ai",
+  "publishedAt": "2026-11-05T12:35:39.000Z",
+  "summary": "Code discovered in the iOS 27.3 beta suggests that HomeView is set to gain support for third-party AI chatbots like ChatGPT and Claude. A leaker spotted the first clue to this a few days ago, and in an updated post says that this feature “is happening” … more…"
+ },
+ {
+  "id": "a8da8e2c2d3deaa8",
+  "title": "See Apple's Touchscreen MacBook Pro in Action",
+  "url": "https://www.macrumors.com/2026/11/05/see-apples-touchscreen-macbook-pro-in-action/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:31:30.000Z",
+  "summary": "Apple enlisted British musician Labrinth to create a new song during an overnight livestream, demonstrating the new touchscreen MacBook Pro and Logic Pro at Apple Tower Theatre in downtown Los Angeles. The session, titled \"Labrinth Live on Mac,\" is now available to watch as a replay lasting almost…"
+ },
+ {
+  "id": "4133c6387cde05c9",
+  "title": "MacBook Neo Shipments Expected to Double in 2027",
+  "url": "https://www.macrumors.com/2026/11/05/macbook-neo-shipments-expected-to-double-in-2027/",
+  "source": "MacRumors",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:21:40.000Z",
+  "summary": "Apple wants suppliers to make 16 million MacBook Neo laptops in 2027, or double the amount expected for this year, according to supply chain sources (via DigiTimes). Apple released its first MacBook Neo in March 2026, featuring an A18 Pro chip with 8GB of RAM, and coming in Silver, Blush, Citrus…"
+ },
+ {
+  "id": "d88cb3477ef64574",
+  "title": "Sshole",
+  "url": "https://sshhole.com/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:19:02.000Z",
+  "summary": "955 points · 263 comments"
+ },
+ {
+  "id": "01a0b2777ec12408",
+  "title": "Resident Evil director Zach Cregger explains why the iPhone is vital to his work",
+  "url": "https://9to5mac.com/2026/11/05/resident-evil-director-zach-cregger-explains-why-the-iphone-is-vital-to-his-work/",
+  "source": "9to5Mac",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:07:57.000Z",
+  "summary": "There have been a number of high-profile movies technically shot on iPhone, but in most cases they are using the same professional cinematography kit they would use with other cameras, including lenses costing tens of thousands of dollars. Resident Evil director Zach Cregger uses his own iPhone in…"
+ },
+ {
+  "id": "34934ff78bfb5d82",
+  "title": "Agility Robotics' Nasdaq debut invites scrutiny of humanoid robot market",
+  "url": "https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/",
+  "source": "Ars Technica",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:00:41.000Z",
+  "summary": "US leader in deploying humanoid robots goes public on the Nasdaq stock exchange."
+ },
+ {
+  "id": "3e8b3899d2ffbf0d",
+  "title": "2026 iPad mini review: Maximizing the mini",
+  "url": "https://arstechnica.com/gadgets/2026/11/ipad-mini-2026-review-maximizing-the-mini/",
+  "source": "Ars Technica",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:00:01.000Z",
+  "summary": "It's more compelling than ever, but also more expensive."
+ },
+ {
+  "id": "abfde4e9518ac3cf",
+  "title": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
+  "url": "https://techcrunch.com/2026/11/05/agility-is-the-first-pure-humanoid-robot-company-on-the-stock-market-are-you-buying/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T12:00:00.000Z",
+  "summary": "Agility arrives on the Nasdaq today as the first publicly-traded pure-play humanoid robotics company."
+ },
+ {
+  "id": "60edab54916757f1",
+  "title": "HomeView Code Suggests Future Support for AI Chatbot Apps, Anti-Spoofing Protection",
+  "url": "https://www.macrumors.com/2026/11/05/homeview-code-suggests-support-ai-chatbot-apps/",
+  "source": "MacRumors",
+  "section": "ai",
+  "publishedAt": "2026-11-05T11:43:52.000Z",
+  "summary": "Code discovered in the iOS 27.3 beta suggests Apple is laying the groundwork for chatbot apps on its upcoming HomeView smart home hub, according to the code investigator known as pdfu. The software HomeView uses to display apps from a connected iPhone or iPad is said to have gained a…"
+ },
+ {
+  "id": "71abd427774e0172",
+  "title": "OpenSSH 10.6p2 Critical workaround for alpine without PAM",
+  "url": "https://www.openssh.org/releasenotes.html",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T11:40:30.000Z",
+  "summary": "243 points · 11 comments"
+ },
+ {
+  "id": "cce5cdb26c2d2842",
+  "title": "Awesome repositories are no longer awesome",
+  "url": "https://erikgahner.github.io/posts/2026/awesome-repositories-are-no-longer-awesome/",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T11:16:51.000Z",
+  "summary": "160 points · 86 comments"
+ },
+ {
+  "id": "88b4e008db458ceb",
+  "title": "Amazon ditches GrubHub, taps Uber Eats for Prime",
+  "url": "https://techcrunch.com/2026/11/05/amazon-ditches-grubhub-taps-uber-eats-for-prime/",
+  "source": "TechCrunch",
+  "section": "tech",
+  "publishedAt": "2026-11-05T11:00:00.000Z",
+  "summary": "Amazon has made Uber Eats its official restaurant delivery partner for Prime members in the United States."
+ },
+ {
+  "id": "3af11b8da61b6f9f",
+  "title": "Amazon teams with Uber Eats for new Prime perks",
+  "url": "https://www.engadget.com/2307194/amazon-teams-with-uber-eats-for-new-prime-perks/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T11:00:00.000Z",
+  "summary": "Order on Amazon's platforms and (sometimes) skip the delivery fees."
+ },
+ {
+  "id": "142a043095f574e1",
+  "title": "Show HN: Spindle – a full-featured, type-safe web framework for OCaml 5",
+  "url": "https://github.com/hyphatech/spindle",
+  "source": "Hacker News",
+  "section": "tech",
+  "publishedAt": "2026-11-05T10:45:28.000Z",
+  "summary": "29 points · 7 comments"
+ },
+ {
+  "id": "c03aa649a443d9ef",
+  "title": "Switch 2 sales fell by almost 40 percent after Nintendo increased prices",
+  "url": "https://www.engadget.com/2307555/switch-2-sales-fell-by-almost-40-percent-nintendo-increased-prices/",
+  "source": "Engadget",
+  "section": "tech",
+  "publishedAt": "2026-11-05T10:44:43.000Z",
+  "summary": "Nintendo reports higher profit but substantially lower Switch 2 sales after it increased console prices."
+ },
+ {
   "id": "573b1db0559524b0",
   "title": "Got an iPhone Duo on Launch Day? Tomorrow Could Be Your Last Chance to Return It",
   "url": "https://www.macrumors.com/2026/11/05/iphone-duo-launch-day-nov-6-last-chance-return/",
